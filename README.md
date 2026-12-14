@@ -1,5 +1,7 @@
 # SocialMedia
 
+[![Build](https://github.com/ninoleladze/SocialMedia/actions/workflows/build.yml/badge.svg)](https://github.com/ninoleladze/SocialMedia/actions/workflows/build.yml)
+
 A secure backend for a social media platform built with ASP.NET Core, C#, and Entity Framework Core.
 
 Features
